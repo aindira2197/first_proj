@@ -1,6 +1,6 @@
-# 🌐 Ozadova Indira - Portfolio
+# 🌐 Azadova Indira - Portfolio
 
-Bu loyiha **Ozadova Indira** tomonidan yaratilgan shaxsiy **portfolio web-sayt** bo‘lib, unda mening IT sohasidagi bilimlarim, loyihalarim va maqsadlarim haqida ma’lumotlar jamlangan.
+Bu loyiha **Azadova Indira** tomonidan yaratilgan shaxsiy **portfolio web-sayt** bo‘lib, unda mening IT sohasidagi bilimlarim, loyihalarim va maqsadlarim haqida ma’lumotlar jamlangan.
 
 ---
 
